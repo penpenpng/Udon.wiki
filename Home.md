@@ -17,7 +17,7 @@ Welcome to the Udon wiki!
 1. [ここ](https://github.com/) からサインアップ
 
 ## Github for Unity を導入する
-1. [https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069](ここ)から add to my assets をクリック
+1. [ここ](https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069)から add to my assets をクリック
 2. 忘れた。誰か続き書いて
 
 # 開発の手順
