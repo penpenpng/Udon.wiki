@@ -16,16 +16,15 @@ Welcome to the Udon wiki!
 ## Github に登録する
 1. [ここ](https://github.com/) からサインアップ
 
-## Github for Unity を導入する
-1. [ここ](https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069)から add to my assets をクリック
-2. 忘れた。誰か続き書いて
-
-[（参考：Qiita記事）](https://qiita.com/toRisouP/items/97c4cddcb735acde2f03)
-
 # 開発の手順
 ## プロジェクトをローカルに持ってくる
 
-TODO: git clone の手順書く
+1. コマンドプロンプトを開いて Desktop 等のわかりやすいフォルダまで移動
+2. `git clone https://github.com/penpenpng/Udon.git` を実行し github の ID とパスワードを入力
+3. フォルダと中身のファイルが色々降ってくるはず
+4. Unity Hub を起動
+5. 「リストに追加」をクリックして、さっき降ってきたフォルダを選択
+6. Unity バージョンが「2020.3.6f1」になっていることを確認し、プロジェクトをクリックして Unity を起動
 
 ## 開発ブランチを作る
 
