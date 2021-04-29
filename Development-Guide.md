@@ -38,8 +38,7 @@ main ブランチから分岐した自分の作業用のブランチを作りま
 ## 開発する
 
 1. https://github.com/penpenpng/Udon/issues に TODO が並んでいるのでひとつ選んでクリック
-2. 右の「Assignees」の下の「assign yourself」をクリック
-  - 複数人で重複して仕事しないようにするためのマークです
+2. 右の「Assignees」の下の「assign yourself」をクリック (複数人で重複して仕事しないようにするためのマークです)
 3. Unity で開発！
 
 ## 開発内容を共有する
