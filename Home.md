@@ -21,4 +21,28 @@ Welcome to the Udon wiki!
 2. 忘れた。誰か続き書いて
 
 # 開発の手順
-TODO: ここに github for unity の使い方書く
+## プロジェクトをローカルに持ってくる
+
+TODO: git clone の手順書く
+
+## 開発ブランチを作る
+
+main ブランチから分岐した自分の作業用のブランチを作ります
+
+1. Unity の github ビューから「Branches」タブを選択
+2. 「Local branches」の下にある「main」をダブルクリックし、「Switch」をクリック
+3. 「Pull」をクリックして main ブランチを最新の状態にする
+4. 「Local branches」の下にある「main」をクリックし、「New Branch」をクリック
+5. 自分のものだとわかる名前を **半角英数で** 入力し、「Create」をクリック
+6. 「Local branches」の下にブランチが増えているはずなのでそれをダブルクリックし、「Switch」をクリック
+7. Unity 上でゲームを開発する
+
+## 開発内容を共有する
+
+1. 区切りのいいところまで開発したら github ビューから「Changes」タブを選択
+2. 「All」をクリックし、下の「Commit Summary」に開発内容の説明を一言程度で簡単に書く (「Commit description」は空欄でいい)
+3. 右下の「Commit to ...」をクリック
+4. 「Push」をクリック
+5. https://github.com/penpenpng/Udon/pulls に移動し、New pull request をクリック
+6. 自分の開発内容の説明を数行で簡単に書く
+7. 以上まで終わったら プルリク作ったよ～ って人々に伝えてください
