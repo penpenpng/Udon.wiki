@@ -30,7 +30,7 @@ Welcome to the Udon wiki!
 
 main ブランチから分岐した自分の作業用のブランチを作ります
 
-1. Unity の github ビューから「Branches」タブを選択
+1. Unity の github ビュー (なければ上のメニューバーから Window > GitHub で出ます) から「Branches」タブを選択
 2. 「Local branches」の下にある「main」をダブルクリックし、「Switch」をクリック
 3. 「Pull」をクリックして main ブランチを最新の状態にする
 4. 「Local branches」の下にある「main」をクリックし、「New Branch」をクリック
