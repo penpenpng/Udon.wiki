@@ -13,7 +13,7 @@
 4. 一番上のツール選択から一番左の選択ツールを選択し、削除したいタイルを選択
 5. Inspector ビューの Delete Selection をクリック
 6. Tile Palette ビューに戻って Ctrl+S
-7. `/Assets/Objects/Tilemap/Tiles` に残っている削除対象ファイルを削除
+7. `/Assets/Objects/Tilemap/Sprites`, `/Assets/Objects/Tilemap/Tiles` に残っている削除対象ファイルを削除
 
 ## 登録済みの Tile を差し替える
 
