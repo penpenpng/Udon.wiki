@@ -5,3 +5,4 @@ Welcome to the Udon wiki!
   - [Tilemap](https://github.com/penpenpng/Udon/wiki/Tilemap): ステージ作成タスクに携わる場合ここを読む
 - [Spec](https://github.com/penpenpng/Udon/wiki/Spec): 仕様
 - [Assets](https://github.com/penpenpng/Udon/wiki/Assets)
+- [FAQ](https://github.com/penpenpng/Udon/wiki/FAQ)
